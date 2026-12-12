@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>金玉緬名館｜Myanmar Name Studio — 緬文名字探索</title>
+  <meta name="description" content="以緬語/Bamar 姓名語料、星期字母傳統與詞素搭配為靈感探索緬文名字，清楚區分語料記錄與生成建議。" />
+
+  <!-- Google Fonts: Padauk (緬文), Noto Serif TC (中文典雅標題), Noto Sans TC (內文), Cormorant Garamond (英文襯線) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Myanmar:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&family=Padauk:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-palette="jade">
+  <!-- 頂部細緻金線裝飾 -->
+  <div class="top-gold-bar" aria-hidden="true"></div>
+
+  <!-- 導覽列 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="金玉緬名館首頁">
+        <span class="brand-crest" aria-hidden="true">မ</span>
+        <div class="brand-text">
+          <span class="brand-title">金玉緬名館</span>
+          <span class="brand-sub">MYANMAR NAME STUDIO</span>
+        </div>
+      </a>
+
+      <nav class="header-actions" aria-label="主要功能">
+        <div class="appearance-switch" role="group" aria-label="介面外觀">
+          <span class="appearance-label">外觀</span>
+          <button type="button" class="appearance-option is-active" data-appearance="classic" aria-pressed="true">Classic</button>
+          <button type="button" class="appearance-option" data-appearance="glass" aria-pressed="false">Apple Glass</button>
+        </div>
+        <a href="#culture-guide" class="btn-ghost btn-sm">
+          <span class="icon-glyph" aria-hidden="true">✦</span>
+          <span>星期與敬稱文化</span>
+        </a>
+        <button type="button" id="openDrawerBtn" class="btn-outline-gold btn-sm" aria-label="收藏與紀錄" aria-haspopup="dialog" aria-controls="collectionDrawer">
+          <span class="icon-glyph" aria-hidden="true">♥</span>
+          <span>收藏與紀錄</span>
+          <span id="favCountBadge" class="badge-count" aria-label="已收藏數量">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero 標題區 -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="hero-eyebrow">နေ့နံ TRADITIONAL BURMESE NAMING STUDIO</p>
+        <h1 class="hero-title">探索屬於你的<span class="text-gold-accent">緬文名字</span></h1>
+        <p class="hero-desc">
+          以<strong>緬語／Bamar 姓名語料、詞素搭配與可選的出生星期字母傳統</strong>為靈感，找出讀音或寓意接近你的名字；每個提案都會標明它是語料記錄，還是依詞素生成。
+        </p>
+        <div class="palette-picker" role="group" aria-label="選擇主題顏色">
+          <span class="palette-picker-label">主題顏色</span>
+          <div class="palette-options">
+            <button type="button" class="palette-option is-active" data-palette="jade" aria-label="翡翠綠主題" aria-pressed="true"><span class="palette-dot" aria-hidden="true"></span><span>翡翠</span></button>
+            <button type="button" class="palette-option" data-palette="ocean" aria-label="海洋藍主題" aria-pressed="false"><span class="palette-dot" aria-hidden="true"></span><span>海洋</span></button>
+            <button type="button" class="palette-option" data-palette="violet" aria-label="紫藤主題" aria-pressed="false"><span class="palette-dot" aria-hidden="true"></span><span>紫藤</span></button>
+            <button type="button" class="palette-option" data-palette="rose" aria-label="玫瑰主題" aria-pressed="false"><span class="palette-dot" aria-hidden="true"></span><span>玫瑰</span></button>
+            <button type="button" class="palette-option" data-palette="amber" aria-label="琥珀主題" aria-pressed="false"><span class="palette-dot" aria-hidden="true"></span><span>琥珀</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 核心雙欄工作區 -->
+    <section class="studio-section">
+      <div class="container studio-grid">
+        <!-- 左欄：輸入與設定表單 -->
+        <aside class="studio-form-card" aria-label="取名設定表單">
+          <form id="nameForm" novalidate>
+            <!-- Step 01: 姓名 -->
+            <div class="form-step">
+              <div class="step-header">
+                <span class="step-num">01</span>
+                <div>
+                  <label for="nameInput" class="step-title">你的中文或英文名字</label>
+                  <p class="step-hint">支援繁簡中文與英文，選用「星期本命」時可留空。</p>
+                </div>
+              </div>
+
+              <div class="input-wrap">
+                <input
+                  type="text"
+                  id="nameInput"
+                  class="text-input"
+                  placeholder="例如：林志明、陳美安、Emily、Alex"
+                  autocomplete="off"
+                  maxlength="40"
+                />
+                <button type="button" id="clearNameBtn" class="input-clear-btn hidden" aria-label="清除輸入">✕</button>
+              </div>
+
+              <!-- 快速範例體驗 -->
+              <div class="quick-examples" aria-label="快速試試範例名字">
+                <span class="quick-label">試試範例：</span>
+                <button type="button" class="chip-sample" data-sample="林志明">林志明</button>
+                <button type="button" class="chip-sample" data-sample="陳美安">陳美安</button>
+                <button type="button" class="chip-sample" data-sample="Emily">Emily</button>
+                <button type="button" class="chip-sample" data-sample="Alex">Alex</button>
+              </div>
+
+              <!-- 即時讀音與寓意偵測條 -->
+              <div id="liveAnalysisBar" class="live-analysis hidden" aria-live="polite"></div>
+
+              <!-- 可摺疊自訂發音（支援台語/粵語/客語或特殊念法） -->
+              <details class="custom-pron-details">
+                <summary>名字有特殊念法（如台語、粵語或客語）？點此自訂發音</summary>
+                <div class="custom-pron-body">
+                  <input
+                    type="text"
+                    id="customPronInput"
+                    class="text-input text-input-sm"
+                    placeholder="用空格分隔音節，例如：lim chi beng 或 chan mei on"
+                    autocomplete="off"
+                    maxlength="60"
+                  />
+                  <p class="micro-hint">輸入你想保留的發音；系統會優先比對緬語姓名詞素，再依搭配規則產生建議。</p>
+                </div>
+              </details>
+            </div>
+
+            <hr class="step-divider" />
+
+            <!-- Step 02: 出生星期（နေ့နံ） -->
+            <div class="form-step">
+              <div class="step-header">
+                <span class="step-num">02</span>
+                <div>
+                  <label for="birthdayInput" class="step-title">出生日期或緬甸出生星期（နေ့နံ）<span class="tag-optional">選填・推薦</span></label>
+                  <p class="step-hint">出生星期字母是可選傳統；其他模式只會將它作為排序偏好。</p>
+                </div>
+              </div>
+
+              <div class="birthday-row">
+                <input type="date" id="birthdayInput" class="text-input date-input" aria-label="選擇西元出生日期" />
+                <button type="button" id="clearDateBtn" class="btn-subtle hidden">清除日期</button>
+              </div>
+
+              <!-- 週三上下午專屬切換（僅於偵測到週三時顯示） -->
+              <div id="wedHalfBox" class="wed-half-box hidden">
+                <span class="wed-half-label">你出生於星期三！緬甸傳統依時辰細分兩組守護星：</span>
+                <div class="segmented-sm" role="radiogroup" aria-label="星期三出生時段">
+                  <button type="button" class="seg-btn active" data-wed-half="am">上午 00:00–12:00（有牙象 · လ ဝ）</button>
+                  <button type="button" class="seg-btn" data-wed-half="pm">下午 12:00–24:00（無牙象 · ယ ရ）</button>
+                </div>
+              </div>
+
+              <!-- 快速點選 8 個星期 -->
+              <div id="weekdayGrid" class="weekday-grid" role="radiogroup" aria-label="選擇緬甸出生星期"></div>
+
+              <!-- 守護獸即時揭曉卡片 -->
+              <div id="guardianMiniCard" class="guardian-mini hidden" aria-live="polite"></div>
+            </div>
+
+            <hr class="step-divider" />
+
+            <!-- Step 03: 命名方式 -->
+            <div class="form-step">
+              <div class="step-header">
+                <span class="step-num">03</span>
+                <div>
+                  <span class="step-title">選擇命名方式</span>
+                  <p class="step-hint">以語料姓名、常見詞素和你選擇的發音／寓意／星期偏好來整理提案。</p>
+                </div>
+              </div>
+
+              <div class="mode-grid" role="radiogroup" aria-label="命名方式">
+                <label class="mode-card active" data-mode="phonetic">
+                  <input type="radio" name="namingMode" value="phonetic" checked class="sr-only" />
+                  <span class="mode-icon" aria-hidden="true">♪</span>
+                  <span class="mode-name">音韻神似</span>
+                  <span class="mode-desc">保留發音線索，優先推薦音韻接近的名字</span>
+                </label>
+
+                <label class="mode-card" data-mode="meaning">
+                  <input type="radio" name="namingMode" value="meaning" class="sr-only" />
+                  <span class="mode-icon" aria-hidden="true">✦</span>
+                  <span class="mode-name">寓意氣質</span>
+                  <span class="mode-desc">挑 1～2 個喜愛的字義與氣質</span>
+                </label>
+
+                <label class="mode-card" data-mode="weekday">
+                  <input type="radio" name="namingMode" value="weekday" class="sr-only" />
+                  <span class="mode-icon" aria-hidden="true">◈</span>
+                  <span class="mode-name">星期本命</span>
+                  <span class="mode-desc">嚴格依所選星期字母群篩選名字</span>
+                </label>
+              </div>
+
+              <!-- 寓意標籤選擇區（模式為 meaning 時顯示） -->
+              <div id="themePickerBox" class="theme-picker hidden">
+                <div class="theme-picker-head">
+                  <span>挑選你想保留的寓意（最多 2 項）</span>
+                  <span id="themeAutoHint" class="theme-auto-hint"></span>
+                </div>
+                <div id="themeChips" class="theme-chips"></div>
+              </div>
+            </div>
+
+            <hr class="step-divider" />
+
+            <!-- Step 04: 風格與音節 -->
+            <div class="form-step">
+              <div class="step-header">
+                <span class="step-num">04</span>
+                <div>
+                  <span class="step-title">風格與音節偏好</span>
+                </div>
+              </div>
+
+              <div class="pref-row">
+                <span class="pref-label">名字氣質</span>
+                <div class="pill-group" id="genderPills" role="radiogroup" aria-label="名字氣質風格">
+                  <button type="button" class="pill-btn active" data-gender="all">男女皆看</button>
+                  <button type="button" class="pill-btn" data-gender="f">溫婉女名</button>
+                  <button type="button" class="pill-btn" data-gender="m">俊朗男名</button>
+                  <button type="button" class="pill-btn" data-gender="u">中性風格</button>
+                </div>
+              </div>
+
+              <div class="pref-row">
+                <span class="pref-label">音節長度</span>
+                <div class="pill-group" id="lengthPills" role="radiogroup" aria-label="名字音節長度">
+                  <button type="button" class="pill-btn active" data-length="auto">自動推薦</button>
+                  <button type="button" class="pill-btn" data-length="1">1 音節</button>
+                  <button type="button" class="pill-btn" data-length="2">2 音節</button>
+                  <button type="button" class="pill-btn" data-length="3">3 音節</button>
+                  <button type="button" class="pill-btn" data-length="4">4 音節</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 錯誤提示 -->
+            <div id="formAlert" class="form-alert hidden" role="alert"></div>
+
+            <!-- 生成按鈕 -->
+            <button type="submit" id="generateBtn" class="btn-primary-jade">
+              <span>生成緬文名字靈感</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </button>
+
+            <p class="privacy-note">
+              <span aria-hidden="true">🔒</span> 全程於你的瀏覽器本機運算，姓名與生日不會上傳或傳送至任何伺服器。
+            </p>
+          </form>
+        </aside>
+
+        <!-- 右欄：結果展示舞台 -->
+        <section class="studio-results-stage" aria-label="緬文名字提案結果" aria-live="polite">
+          <!-- 初始歡迎畫面 -->
+          <div id="emptyState" class="empty-stage">
+            <div class="empty-ornament" aria-hidden="true">
+              <span class="empty-mm-greeting">မင်္ဂလာပါ</span>
+              <span class="empty-rom-greeting">Mingalaba · 吉祥如意</span>
+            </div>
+            <h2 class="empty-title">準備好探索你的緬文名字了嗎？</h2>
+            <p class="empty-subtitle">
+              可用音韻、寓意或出生星期偏好探索名字；每張提案都會清楚標出姓名語料記錄，或依詞素生成的靈感組合。
+            </p>
+
+            <div class="feature-preview-grid">
+              <div class="fp-item">
+                <span class="fp-icon" aria-hidden="true">◈</span>
+                <h3>八大守護獸換算</h3>
+                <p>從出生星期找到專屬緬文字母與守護靈獸</p>
+              </div>
+              <div class="fp-item">
+                <span class="fp-icon" aria-hidden="true">❖</span>
+                <h3>逐字拆解與敬稱</h3>
+                <p>看懂每個緬文字的意思，並體驗 Maung / Ko / Ma 敬稱</p>
+              </div>
+              <div class="fp-item">
+                <span class="fp-icon" aria-hidden="true">🔊</span>
+                <h3>標準與逐字朗讀</h3>
+                <p>點擊聆聽發音，慢速模式同步高亮每個音節</p>
+              </div>
+              <div class="fp-item">
+                <span class="fp-icon" aria-hidden="true">🎴</span>
+                <h3>一鍵匯出精美名片</h3>
+                <p>翡翠御金／象牙暖玉雙款高畫質 PNG，發 IG/FB 超好看</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 生成結果容器 -->
+          <div id="resultsContainer" class="results-container hidden">
+            <div class="results-topbar">
+              <div>
+                <p class="results-eyebrow">YOUR BURMESE NAME PROPOSALS</p>
+                <h2 id="resultsHeading" class="results-heading">你的專屬緬文名字提案</h2>
+              </div>
+              <div class="results-actions">
+                <button type="button" id="shuffleBtn" class="btn-outline-gold btn-sm">
+                  <span aria-hidden="true">↻</span> 再換一組
+                </button>
+                <button type="button" id="resetBtn" class="btn-subtle btn-sm">
+                  重新輸入
+                </button>
+              </div>
+            </div>
+
+            <!-- 發音聲音選擇（Nara Mini v1 AI 緬語語音） -->
+            <div id="voicePicker" class="voice-picker hidden">
+              <span class="voice-label">🔊 發音聲音 <small>Nara AI</small></span>
+              <div class="pill-group voice-pills" role="radiogroup" aria-label="選擇發音聲音"></div>
+            </div>
+
+            <!-- 星期守護星橫幅（有選星期時顯示） -->
+            <div id="resultGuardianBanner" class="result-guardian-banner hidden"></div>
+
+            <!-- 3 張提案卡片 -->
+            <div id="proposalList" class="proposal-list"></div>
+
+            <!-- 文化說明註記 -->
+            <div class="cultural-footnote">
+              <p>
+                <strong>文化小提醒：</strong>本工具主要參考 Bamar／緬語姓名習慣；緬甸不同族群各有命名方式。提案會分成「語料中記錄過」與「依常見詞素搭配生成」，後者不是已核實的真人姓名。星期字母是可選傳統，不代表每個家庭都採用。
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- 文化小百科區（點擊八大守護星可直接套用！） -->
+    <section id="culture-guide" class="culture-section">
+      <div class="container">
+        <div class="section-header-center">
+          <p class="hero-eyebrow">BURMESE NAMING CULTURE</p>
+          <h2 class="section-title">認識緬甸取名文化：星期、守護獸與敬稱</h2>
+          <p class="section-desc">
+            部分家庭會參考出生星期為名字選首字；此習俗並非每個人都採用。你可點選星期卡片，了解字母群並作為命名偏好。
+          </p>
+        </div>
+
+        <div id="cultureWeekdayCards" class="culture-weekday-grid"></div>
+
+        <div class="culture-info-grid">
+          <article class="culture-info-card">
+            <span class="ci-tag">01 · 無姓氏文化</span>
+            <h3>Bamar 姓名如何看待「姓」？</h3>
+            <p>
+              Bamar／緬語命名通常以完整個人名為單位，沒有世襲姓氏；不過緬甸族群的規則不完全相同，有些族群會使用家族或氏族名。取緬語靈感名時，不必把中文姓氏硬塞進名字。
+            </p>
+          </article>
+
+          <article class="culture-info-card">
+            <span class="ci-tag">02 · 敬稱的溫度</span>
+            <h3>Ko、Ma、U、Daw 怎麼分？</h3>
+            <p>
+              <strong>Maung、Ko、Ma、U、Daw</strong> 常作名字前的稱呼，會隨年齡、關係與場合改變；部分稱呼也會出現在個人名裡。不同族群與社交場合用法有差異，所以敬稱應按對象調整。
+            </p>
+          </article>
+
+          <article class="culture-info-card">
+            <span class="ci-tag">03 · 音韻美學</span>
+            <h3>為何不建議直接「逐字音譯」？</h3>
+            <p>
+              緬文拼寫、羅馬拼寫和讀音不會一對一對應；機械式逐字音譯容易失真。系統會先比對詞素與常見相鄰搭配，但自動生成的組合仍是命名靈感，正式使用前最好請熟悉緬語的使用者確認。
+            </p>
+          </article>
+
+          <article class="culture-info-card">
+            <span class="ci-tag">04 · 語料範圍</span>
+            <h3>名字資料從哪裡來？</h3>
+            <p>
+              目前詞庫收錄 125 個姓名詞素與 156 組語料姓名記錄。搭配例子參考 <a href="https://burmesenames.wordpress.com/about-the-burmese-name-data/" target="_blank" rel="noopener">Burmese Names 姓名語料</a>及其電話簿樣本說明。約 23 萬筆記錄偏向較年長、男性、城市與較富裕的登錄者；筆數只反映該樣本，不能代表當代全體人口或名字受歡迎程度。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-mm">မင်္ဂလာပါ · 金玉緬名館 Myanmar Name Studio</p>
+      <p class="footer-note">文化體驗與命名靈感工具 · 語料記錄與生成提案分開標示；Bamar／緬語習俗不代表緬甸所有族群。</p>
+      <p class="footer-note footer-credit">
+        語音採用 <strong>Nara Mini v1</strong> by Nara contributors，a Kokoro-based Burmese and English speech model ·
+        <a href="https://naraaudio.app" target="_blank" rel="noopener">naraaudio.app</a> ·
+        <a href="https://huggingface.co/YeeNyunn/nara-mini-v1" target="_blank" rel="noopener">huggingface.co/YeeNyunn/nara-mini-v1</a> ·
+        Licensed under Apache 2.0（見 <a href="audio/LICENSE" target="_blank">LICENSE</a> 與 <a href="audio/NOTICE" target="_blank">NOTICE</a>）。
+      </p>
+    </div>
+  </footer>
+
+  <!-- 分享圖卡預覽與匯出 Modal -->
+  <div id="shareModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="shareModalTitle">
+    <div class="modal-panel share-modal-panel">
+      <div class="modal-header">
+        <div>
+          <p class="modal-eyebrow">SHARE CARD STUDIO</p>
+          <h3 id="shareModalTitle" class="modal-title">專屬緬文名片預覽</h3>
+        </div>
+        <button type="button" id="closeShareModalBtn" class="modal-close" aria-label="關閉視窗">✕</button>
+      </div>
+
+      <div class="share-modal-body">
+        <div class="share-canvas-wrap">
+          <canvas id="shareCanvas" aria-label="緬文名片預覽圖"></canvas>
+        </div>
+
+        <div class="share-controls">
+          <div class="share-control-group">
+            <span class="sc-label">名片質感配色</span>
+            <div class="pill-group" id="cardThemePills">
+              <button type="button" class="pill-btn active" data-card-theme="jade">翡翠御金（深色）</button>
+              <button type="button" class="pill-btn" data-card-theme="ivory">象牙暖玉（淺色）</button>
+            </div>
+          </div>
+
+          <div class="share-control-group">
+            <span class="sc-label">社群圖片比例</span>
+            <div class="pill-group" id="cardRatioPills">
+              <button type="button" class="pill-btn active" data-card-ratio="4:5">IG 貼文 / FB（4:5）</button>
+              <button type="button" class="pill-btn" data-card-ratio="9:16">IG 限時動態（9:16）</button>
+            </div>
+          </div>
+
+          <div class="share-download-actions">
+            <button type="button" id="downloadPngBtn" class="btn-primary-jade">
+              <span aria-hidden="true">⬇</span> 下載高畫質 PNG 圖卡
+            </button>
+            <button type="button" id="copyCardTextBtn" class="btn-outline-gold">
+              <span aria-hidden="true">📋</span> 複製分享文案
+            </button>
+          </div>
+          <p class="micro-hint">高解析度 1080px 渲染，直接儲存即可分享到 IG 限動、Threads 或 Facebook 留言區！</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 收藏與歷史紀錄側欄 Drawer -->
+  <div id="collectionDrawer" class="drawer-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer-panel">
+      <div class="modal-header">
+        <div>
+          <p class="modal-eyebrow">MY COLLECTION</p>
+          <h3 id="drawerTitle" class="modal-title">我的收藏與紀錄</h3>
+        </div>
+        <button type="button" id="closeDrawerBtn" class="modal-close" aria-label="關閉側欄">✕</button>
+      </div>
+
+      <div class="drawer-tabs" role="tablist">
+        <button type="button" class="drawer-tab active" data-drawer-tab="favorites" role="tab" aria-selected="true">
+          我的收藏 (<span id="drawerFavCount">0</span>)
+        </button>
+        <button type="button" class="drawer-tab" data-drawer-tab="history" role="tab" aria-selected="false">
+          最近紀錄 (<span id="drawerHistCount">0</span>)
+        </button>
+      </div>
+
+      <div id="drawerContent" class="drawer-content"></div>
+
+      <div class="drawer-footer">
+        <button type="button" id="clearDrawerTabBtn" class="btn-subtle btn-sm">清空目前分頁</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast 訊息提示 -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- 模組腳本（純靜態載入，直接開 index.html 或部署靜態網站皆可運作） -->
+  <script src="js/data-weekdays.js"></script>
+  <script src="js/data-lexicon.js"></script>
+  <script src="js/data-chinese.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/speech.js"></script>
+  <script src="js/card-export.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

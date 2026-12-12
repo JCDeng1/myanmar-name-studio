@@ -1,0 +1,792 @@
+{
+ "model": "Nara Mini v1",
+ "sampleRate": 24000,
+ "voices": [
+  "thazin",
+  "shoon",
+  "ko-banyar",
+  "htet-myat"
+ ],
+ "clips": {
+  "m_aung": {
+   "thazin": 0.497,
+   "shoon": 0.581,
+   "ko-banyar": 0.324,
+   "htet-myat": 0.343
+  },
+  "m_aye": {
+   "thazin": 0.449,
+   "shoon": 0.404,
+   "ko-banyar": 0.317,
+   "htet-myat": 0.36
+  },
+  "m_ei": {
+   "thazin": 0.421,
+   "shoon": 0.51,
+   "ko-banyar": 0.262,
+   "htet-myat": 0.309
+  },
+  "m_eain": {
+   "thazin": 0.334,
+   "shoon": 0.572,
+   "ko-banyar": 0.324,
+   "htet-myat": 0.347
+  },
+  "m_alin": {
+   "thazin": 0.435,
+   "shoon": 0.424,
+   "ko-banyar": 0.372,
+   "htet-myat": 0.388
+  },
+  "m_oo": {
+   "thazin": 0.445,
+   "shoon": 0.406,
+   "ko-banyar": 0.323,
+   "htet-myat": 0.3
+  },
+  "m_arkar": {
+   "thazin": 0.485,
+   "shoon": 0.495,
+   "ko-banyar": 0.409,
+   "htet-myat": 0.493
+  },
+  "m_eindra": {
+   "thazin": 0.507,
+   "shoon": 0.527,
+   "ko-banyar": 0.409,
+   "htet-myat": 0.449
+  },
+  "m_kyaw": {
+   "thazin": 0.376,
+   "shoon": 0.559,
+   "ko-banyar": 0.353,
+   "htet-myat": 0.427
+  },
+  "m_kaung": {
+   "thazin": 0.498,
+   "shoon": 0.453,
+   "ko-banyar": 0.323,
+   "htet-myat": 0.362
+  },
+  "m_khant": {
+   "thazin": 0.44,
+   "shoon": 0.617,
+   "ko-banyar": 0.284,
+   "htet-myat": 0.327
+  },
+  "m_khin": {
+   "thazin": 0.44,
+   "shoon": 0.666,
+   "ko-banyar": 0.304,
+   "htet-myat": 0.303
+  },
+  "m_kalyar": {
+   "thazin": 0.451,
+   "shoon": 0.546,
+   "ko-banyar": 0.421,
+   "htet-myat": 0.436
+  },
+  "m_kay": {
+   "thazin": 0.317,
+   "shoon": 0.49,
+   "ko-banyar": 0.31,
+   "htet-myat": 0.374
+  },
+  "m_kyaing": {
+   "thazin": 0.386,
+   "shoon": 0.581,
+   "ko-banyar": 0.348,
+   "htet-myat": 0.396
+  },
+  "m_kye": {
+   "thazin": 0.356,
+   "shoon": 0.488,
+   "ko-banyar": 0.383,
+   "htet-myat": 0.399
+  },
+  "m_ngwe": {
+   "thazin": 0.391,
+   "shoon": 0.558,
+   "ko-banyar": 0.443,
+   "htet-myat": 0.347
+  },
+  "m_nyein": {
+   "thazin": 0.467,
+   "shoon": 0.56,
+   "ko-banyar": 0.397,
+   "htet-myat": 0.367
+  },
+  "m_ko": {
+   "thazin": 0.307,
+   "shoon": 0.594,
+   "ko-banyar": 0.309,
+   "htet-myat": 0.389
+  },
+  "m_kyi": {
+   "thazin": 0.347,
+   "shoon": 0.654,
+   "ko-banyar": 0.434,
+   "htet-myat": 0.393
+  },
+  "m_su": {
+   "thazin": 0.608,
+   "shoon": 0.553,
+   "ko-banyar": 0.455,
+   "htet-myat": 0.446
+  },
+  "m_hsu": {
+   "thazin": 0.445,
+   "shoon": 0.538,
+   "ko-banyar": 0.373,
+   "htet-myat": 0.415
+  },
+  "m_san": {
+   "thazin": 0.458,
+   "shoon": 0.557,
+   "ko-banyar": 0.42,
+   "htet-myat": 0.43
+  },
+  "m_sithu": {
+   "thazin": 0.525,
+   "shoon": 0.782,
+   "ko-banyar": 0.528,
+   "htet-myat": 0.553
+  },
+  "m_soe": {
+   "thazin": 0.379,
+   "shoon": 0.583,
+   "ko-banyar": 0.442,
+   "htet-myat": 0.441
+  },
+  "m_swe": {
+   "thazin": 0.448,
+   "shoon": 0.62,
+   "ko-banyar": 0.424,
+   "htet-myat": 0.393
+  },
+  "m_zaw": {
+   "thazin": 0.377,
+   "shoon": 0.536,
+   "ko-banyar": 0.432,
+   "htet-myat": 0.447
+  },
+  "m_zin": {
+   "thazin": 0.393,
+   "shoon": 0.639,
+   "ko-banyar": 0.375,
+   "htet-myat": 0.427
+  },
+  "m_zayar": {
+   "thazin": 0.524,
+   "shoon": 0.604,
+   "ko-banyar": 0.489,
+   "htet-myat": 0.499
+  },
+  "m_zwe": {
+   "thazin": 0.484,
+   "shoon": 0.534,
+   "ko-banyar": 0.428,
+   "htet-myat": 0.412
+  },
+  "m_nyi": {
+   "thazin": 0.355,
+   "shoon": 0.586,
+   "ko-banyar": 0.363,
+   "htet-myat": 0.365
+  },
+  "m_nyo": {
+   "thazin": 0.365,
+   "shoon": 0.538,
+   "ko-banyar": 0.391,
+   "htet-myat": 0.377
+  },
+  "m_lin": {
+   "thazin": 0.464,
+   "shoon": 0.56,
+   "ko-banyar": 0.373,
+   "htet-myat": 0.367
+  },
+  "m_lwin": {
+   "thazin": 0.458,
+   "shoon": 0.607,
+   "ko-banyar": 0.37,
+   "htet-myat": 0.376
+  },
+  "m_la": {
+   "thazin": 0.504,
+   "shoon": 0.484,
+   "ko-banyar": 0.381,
+   "htet-myat": 0.38
+  },
+  "m_lay": {
+   "thazin": 0.481,
+   "shoon": 0.538,
+   "ko-banyar": 0.379,
+   "htet-myat": 0.342
+  },
+  "m_hla": {
+   "thazin": 0.413,
+   "shoon": 0.45,
+   "ko-banyar": 0.361,
+   "htet-myat": 0.377
+  },
+  "m_hlaing": {
+   "thazin": 0.492,
+   "shoon": 0.393,
+   "ko-banyar": 0.394,
+   "htet-myat": 0.38
+  },
+  "m_win": {
+   "thazin": 0.499,
+   "shoon": 0.559,
+   "ko-banyar": 0.369,
+   "htet-myat": 0.343
+  },
+  "m_wai": {
+   "thazin": 0.334,
+   "shoon": 0.484,
+   "ko-banyar": 0.366,
+   "htet-myat": 0.337
+  },
+  "m_wutyi": {
+   "thazin": 0.448,
+   "shoon": 0.506,
+   "ko-banyar": 0.452,
+   "htet-myat": 0.428
+  },
+  "m_wint": {
+   "thazin": 0.345,
+   "shoon": 0.534,
+   "ko-banyar": 0.304,
+   "htet-myat": 0.328
+  },
+  "m_wunna": {
+   "thazin": 0.5,
+   "shoon": 0.505,
+   "ko-banyar": 0.406,
+   "htet-myat": 0.439
+  },
+  "m_yadanar": {
+   "thazin": 0.597,
+   "shoon": 0.66,
+   "ko-banyar": 0.533,
+   "htet-myat": 0.576
+  },
+  "m_yamin": {
+   "thazin": 0.552,
+   "shoon": 0.544,
+   "ko-banyar": 0.43,
+   "htet-myat": 0.491
+  },
+  "m_yoon": {
+   "thazin": 0.493,
+   "shoon": 0.549,
+   "ko-banyar": 0.349,
+   "htet-myat": 0.363
+  },
+  "m_yu": {
+   "thazin": 0.462,
+   "shoon": 0.493,
+   "ko-banyar": 0.332,
+   "htet-myat": 0.343
+  },
+  "m_ye": {
+   "thazin": 0.47,
+   "shoon": 0.541,
+   "ko-banyar": 0.379,
+   "htet-myat": 0.367
+  },
+  "m_yan": {
+   "thazin": 0.52,
+   "shoon": 0.559,
+   "ko-banyar": 0.405,
+   "htet-myat": 0.402
+  },
+  "m_shwe": {
+   "thazin": 0.502,
+   "shoon": 0.586,
+   "ko-banyar": 0.479,
+   "htet-myat": 0.42
+  },
+  "m_yee": {
+   "thazin": 0.354,
+   "shoon": 0.533,
+   "ko-banyar": 0.367,
+   "htet-myat": 0.371
+  },
+  "m_yint": {
+   "thazin": 0.433,
+   "shoon": 0.582,
+   "ko-banyar": 0.336,
+   "htet-myat": 0.358
+  },
+  "m_may": {
+   "thazin": 0.377,
+   "shoon": 0.518,
+   "ko-banyar": 0.402,
+   "htet-myat": 0.362
+  },
+  "m_moe": {
+   "thazin": 0.486,
+   "shoon": 0.539,
+   "ko-banyar": 0.377,
+   "htet-myat": 0.381
+  },
+  "m_min": {
+   "thazin": 0.501,
+   "shoon": 0.557,
+   "ko-banyar": 0.349,
+   "htet-myat": 0.333
+  },
+  "m_myat": {
+   "thazin": 0.34,
+   "shoon": 0.534,
+   "ko-banyar": 0.385,
+   "htet-myat": 0.346
+  },
+  "m_myint": {
+   "thazin": 0.359,
+   "shoon": 0.602,
+   "ko-banyar": 0.312,
+   "htet-myat": 0.349
+  },
+  "m_myo": {
+   "thazin": 0.358,
+   "shoon": 0.51,
+   "ko-banyar": 0.372,
+   "htet-myat": 0.372
+  },
+  "m_phyo": {
+   "thazin": 0.416,
+   "shoon": 0.512,
+   "ko-banyar": 0.285,
+   "htet-myat": 0.365
+  },
+  "m_phyu": {
+   "thazin": 0.41,
+   "shoon": 0.642,
+   "ko-banyar": 0.304,
+   "htet-myat": 0.327
+  },
+  "m_pyae": {
+   "thazin": 0.457,
+   "shoon": 0.585,
+   "ko-banyar": 0.322,
+   "htet-myat": 0.374
+  },
+  "m_paing": {
+   "thazin": 0.361,
+   "shoon": 0.619,
+   "ko-banyar": 0.337,
+   "htet-myat": 0.298
+  },
+  "m_poe": {
+   "thazin": 0.306,
+   "shoon": 0.608,
+   "ko-banyar": 0.302,
+   "htet-myat": 0.344
+  },
+  "m_phone": {
+   "thazin": 0.357,
+   "shoon": 0.585,
+   "ko-banyar": 0.372,
+   "htet-myat": 0.375
+  },
+  "m_pan": {
+   "thazin": 0.315,
+   "shoon": 0.515,
+   "ko-banyar": 0.363,
+   "htet-myat": 0.305
+  },
+  "m_pearl": {
+   "thazin": 0.424,
+   "shoon": 0.572,
+   "ko-banyar": 0.383,
+   "htet-myat": 0.396
+  },
+  "m_thura": {
+   "thazin": 0.446,
+   "shoon": 0.439,
+   "ko-banyar": 0.345,
+   "htet-myat": 0.384
+  },
+  "m_thet": {
+   "thazin": 0.484,
+   "shoon": 0.612,
+   "ko-banyar": 0.263,
+   "htet-myat": 0.341
+  },
+  "m_thiri": {
+   "thazin": 0.42,
+   "shoon": 0.616,
+   "ko-banyar": 0.344,
+   "htet-myat": 0.407
+  },
+  "m_thandar": {
+   "thazin": 0.473,
+   "shoon": 0.466,
+   "ko-banyar": 0.357,
+   "htet-myat": 0.435
+  },
+  "m_thida": {
+   "thazin": 0.442,
+   "shoon": 0.68,
+   "ko-banyar": 0.386,
+   "htet-myat": 0.404
+  },
+  "m_thant": {
+   "thazin": 0.472,
+   "shoon": 0.599,
+   "ko-banyar": 0.286,
+   "htet-myat": 0.36
+  },
+  "m_thaw": {
+   "thazin": 0.332,
+   "shoon": 0.562,
+   "ko-banyar": 0.332,
+   "htet-myat": 0.412
+  },
+  "m_thuta": {
+   "thazin": 0.425,
+   "shoon": 0.434,
+   "ko-banyar": 0.346,
+   "htet-myat": 0.392
+  },
+  "m_theingi": {
+   "thazin": 0.491,
+   "shoon": 0.633,
+   "ko-banyar": 0.377,
+   "htet-myat": 0.415
+  },
+  "m_hein": {
+   "thazin": 0.467,
+   "shoon": 0.416,
+   "ko-banyar": 0.369,
+   "htet-myat": 0.359
+  },
+  "m_han": {
+   "thazin": 0.344,
+   "shoon": 0.638,
+   "ko-banyar": 0.386,
+   "htet-myat": 0.388
+  },
+  "m_hsu_h": {
+   "thazin": 0.473,
+   "shoon": 0.529,
+   "ko-banyar": 0.455,
+   "htet-myat": 0.494
+  },
+  "m_htet": {
+   "thazin": 0.43,
+   "shoon": 0.586,
+   "ko-banyar": 0.325,
+   "htet-myat": 0.314
+  },
+  "m_htun": {
+   "thazin": 0.418,
+   "shoon": 0.566,
+   "ko-banyar": 0.29,
+   "htet-myat": 0.307
+  },
+  "m_tin": {
+   "thazin": 0.343,
+   "shoon": 0.662,
+   "ko-banyar": 0.336,
+   "htet-myat": 0.317
+  },
+  "m_tint": {
+   "thazin": 0.457,
+   "shoon": 0.635,
+   "ko-banyar": 0.265,
+   "htet-myat": 0.294
+  },
+  "m_naing": {
+   "thazin": 0.39,
+   "shoon": 0.452,
+   "ko-banyar": 0.398,
+   "htet-myat": 0.351
+  },
+  "m_nandar": {
+   "thazin": 0.518,
+   "shoon": 0.553,
+   "ko-banyar": 0.414,
+   "htet-myat": 0.475
+  },
+  "m_nilar": {
+   "thazin": 0.465,
+   "shoon": 0.571,
+   "ko-banyar": 0.449,
+   "htet-myat": 0.456
+  },
+  "m_nwe": {
+   "thazin": 0.39,
+   "shoon": 0.555,
+   "ko-banyar": 0.422,
+   "htet-myat": 0.388
+  },
+  "m_hnin": {
+   "thazin": 0.425,
+   "shoon": 0.539,
+   "ko-banyar": 0.333,
+   "htet-myat": 0.312
+  },
+  "m_nay": {
+   "thazin": 0.37,
+   "shoon": 0.539,
+   "ko-banyar": 0.347,
+   "htet-myat": 0.357
+  },
+  "m_noe": {
+   "thazin": 0.492,
+   "shoon": 0.56,
+   "ko-banyar": 0.373,
+   "htet-myat": 0.361
+  },
+  "m_di": {
+   "thazin": 0.439,
+   "shoon": 0.79,
+   "ko-banyar": 0.387,
+   "htet-myat": 0.424
+  },
+  "m_sone": {
+   "thazin": 0.424,
+   "shoon": 0.672,
+   "ko-banyar": 0.44,
+   "htet-myat": 0.431
+  },
+  "m_chan": {
+   "thazin": 0.465,
+   "shoon": 0.559,
+   "ko-banyar": 0.364,
+   "htet-myat": 0.357
+  },
+  "m_mon": {
+   "thazin": 0.391,
+   "shoon": 0.565,
+   "ko-banyar": 0.401,
+   "htet-myat": 0.354
+  },
+  "m_waddy": {
+   "thazin": 0.472,
+   "shoon": 0.519,
+   "ko-banyar": 0.447,
+   "htet-myat": 0.445
+  },
+  "m_khet": {
+   "thazin": 0.435,
+   "shoon": 0.522,
+   "ko-banyar": 0.349,
+   "htet-myat": 0.281
+  },
+  "m_sanda": {
+   "thazin": 0.542,
+   "shoon": 0.623,
+   "ko-banyar": 0.465,
+   "htet-myat": 0.531
+  },
+  "m_kyal": {
+   "thazin": 0.553,
+   "shoon": 0.535,
+   "ko-banyar": 0.514,
+   "htet-myat": 0.498
+  },
+  "m_myintmo": {
+   "thazin": 0.359,
+   "shoon": 0.602,
+   "ko-banyar": 0.312,
+   "htet-myat": 0.349
+  },
+  "m_zabe": {
+   "thazin": 0.502,
+   "shoon": 0.63,
+   "ko-banyar": 0.499,
+   "htet-myat": 0.524
+  },
+  "h_maung": {
+   "thazin": 0.399,
+   "shoon": 0.598,
+   "ko-banyar": 0.391,
+   "htet-myat": 0.358
+  },
+  "h_ko": {
+   "thazin": 0.307,
+   "shoon": 0.594,
+   "ko-banyar": 0.309,
+   "htet-myat": 0.389
+  },
+  "h_u": {
+   "thazin": 0.445,
+   "shoon": 0.406,
+   "ko-banyar": 0.323,
+   "htet-myat": 0.3
+  },
+  "h_ma": {
+   "thazin": 0.499,
+   "shoon": 0.482,
+   "ko-banyar": 0.362,
+   "htet-myat": 0.367
+  },
+  "h_daw": {
+   "thazin": 0.309,
+   "shoon": 0.527,
+   "ko-banyar": 0.295,
+   "htet-myat": 0.347
+  },
+  "m_tun": {
+   "thazin": 0.418,
+   "shoon": 0.566,
+   "ko-banyar": 0.29,
+   "htet-myat": 0.307
+  },
+  "m_thein": {
+   "thazin": 0.313,
+   "shoon": 0.388,
+   "ko-banyar": 0.325,
+   "htet-myat": 0.352
+  },
+  "m_than": {
+   "thazin": 0.315,
+   "shoon": 0.396,
+   "ko-banyar": 0.311,
+   "htet-myat": 0.359
+  },
+  "m_sein": {
+   "thazin": 0.418,
+   "shoon": 0.674,
+   "ko-banyar": 0.44,
+   "htet-myat": 0.426
+  },
+  "m_nyunt": {
+   "thazin": 0.47,
+   "shoon": 0.591,
+   "ko-banyar": 0.346,
+   "htet-myat": 0.346
+  },
+  "m_htoo": {
+   "thazin": 0.434,
+   "shoon": 0.56,
+   "ko-banyar": 0.293,
+   "htet-myat": 0.312
+  },
+  "m_htut": {
+   "thazin": 0.432,
+   "shoon": 0.621,
+   "ko-banyar": 0.32,
+   "htet-myat": 0.309
+  },
+  "m_htin": {
+   "thazin": 0.476,
+   "shoon": 0.679,
+   "ko-banyar": 0.29,
+   "htet-myat": 0.312
+  },
+  "m_gyi": {
+   "thazin": 0.451,
+   "shoon": 0.654,
+   "ko-banyar": 0.399,
+   "htet-myat": 0.352
+  },
+  "m_htay": {
+   "thazin": 0.423,
+   "shoon": 0.518,
+   "ko-banyar": 0.318,
+   "htet-myat": 0.322
+  },
+  "m_chit": {
+   "thazin": 0.427,
+   "shoon": 0.613,
+   "ko-banyar": 0.378,
+   "htet-myat": 0.41
+  },
+  "m_cho": {
+   "thazin": 0.486,
+   "shoon": 0.603,
+   "ko-banyar": 0.318,
+   "htet-myat": 0.429
+  },
+  "m_khaing": {
+   "thazin": 0.459,
+   "shoon": 0.64,
+   "ko-banyar": 0.324,
+   "htet-myat": 0.342
+  },
+  "m_maw": {
+   "thazin": 0.373,
+   "shoon": 0.539,
+   "ko-banyar": 0.414,
+   "htet-myat": 0.394
+  },
+  "m_mi": {
+   "thazin": 0.447,
+   "shoon": 0.505,
+   "ko-banyar": 0.359,
+   "htet-myat": 0.323
+  },
+  "m_nu": {
+   "thazin": 0.489,
+   "shoon": 0.483,
+   "ko-banyar": 0.353,
+   "htet-myat": 0.313
+  },
+  "m_ohn": {
+   "thazin": 0.43,
+   "shoon": 0.379,
+   "ko-banyar": 0.325,
+   "htet-myat": 0.33
+  },
+  "m_paw": {
+   "thazin": 0.327,
+   "shoon": 0.584,
+   "ko-banyar": 0.319,
+   "htet-myat": 0.324
+  },
+  "m_po": {
+   "thazin": 0.333,
+   "shoon": 0.619,
+   "ko-banyar": 0.306,
+   "htet-myat": 0.337
+  },
+  "m_pwint": {
+   "thazin": 0.444,
+   "shoon": 0.616,
+   "ko-banyar": 0.272,
+   "htet-myat": 0.299
+  },
+  "m_thaung": {
+   "thazin": 0.323,
+   "shoon": 0.421,
+   "ko-banyar": 0.327,
+   "htet-myat": 0.34
+  },
+  "m_thi": {
+   "thazin": 0.314,
+   "shoon": 0.633,
+   "ko-banyar": 0.293,
+   "htet-myat": 0.36
+  },
+  "m_thin": {
+   "thazin": 0.334,
+   "shoon": 0.583,
+   "ko-banyar": 0.296,
+   "htet-myat": 0.344
+  },
+  "m_thu": {
+   "thazin": 0.332,
+   "shoon": 0.561,
+   "ko-banyar": 0.304,
+   "htet-myat": 0.385
+  },
+  "m_thuzar": {
+   "thazin": 0.477,
+   "shoon": 0.508,
+   "ko-banyar": 0.438,
+   "htet-myat": 0.469
+  },
+  "m_zarni": {
+   "thazin": 0.528,
+   "shoon": 0.627,
+   "ko-banyar": 0.476,
+   "htet-myat": 0.496
+  }
+ }
+}
